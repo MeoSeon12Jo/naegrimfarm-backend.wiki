@@ -1,38 +1,51 @@
 ### 로그인 페이지
-![image](https://user-images.githubusercontent.com/44194990/171587001-1c5f612f-b833-4e2b-b90a-f8ea4cf62898.png)
+![image](https://user-images.githubusercontent.com/104349901/176144095-984aa1bb-48b9-4675-82f4-abe49c6cca61.png)
 <br><br><br>
 
 ### 회원가입 페이지
-![image](https://user-images.githubusercontent.com/44194990/171587039-17c3ba3c-a15f-487b-a1b2-e3e82ede7491.png)
-<br><br><br>
-
-### 취향분석 페이지
-![image](https://user-images.githubusercontent.com/44194990/171587083-ff00e911-fb7e-45eb-9a6c-027970ac478b.png)
+![image](https://user-images.githubusercontent.com/104349901/176144204-07b82148-f839-4a40-90f5-064721612aaa.png)
 <br><br><br>
 
 ### 메인 페이지
-![image](https://user-images.githubusercontent.com/44194990/171587576-bc3f1a61-8905-4967-9078-df46be79df0c.png)
+![image](https://user-images.githubusercontent.com/104349901/176144273-8b002e49-1dd0-43bf-a2d2-1762c4198f54.png)
 <br><br><br>
 
-### 장르 페이지
-![image](https://user-images.githubusercontent.com/44194990/171587194-3574d3a7-f268-4885-9b30-645326d14397.png)
+### 메인 페이지 (스크롤 하단)
+![image](https://user-images.githubusercontent.com/104349901/176144361-4932a69c-94af-4517-95fd-32d01addf202.png)
 <br><br><br>
 
-### 검색 결과 페이지
-![image](https://user-images.githubusercontent.com/44194990/171587285-0e8a5f25-af57-44dc-9f3d-9132747ef5e9.png)
+### 경매 리스트 페이지
+![image](https://user-images.githubusercontent.com/104349901/176144678-ee5b54a5-1241-42ba-9745-fc22f3c2a36a.png)
 <br><br><br>
 
-### 북마크 페이지
-![image](https://user-images.githubusercontent.com/44194990/171587247-310c1aff-8a71-44f7-8307-ac0e7fabba60.png)
+### 경매 상세 페이지
+![image](https://user-images.githubusercontent.com/104349901/176144972-76bf4c3b-b06b-4541-b76e-d89a6c4c24b2.png)
 <br><br><br>
 
-### 썸네일 클릭 시 이동하는 상세 페이지
-![image](https://user-images.githubusercontent.com/44194990/171587365-18a7bc02-e57b-4d5e-8ce7-35d3d84e98d5.png)
+### 경매 상세 페이지( 하단 스크롤 )
+![image](https://user-images.githubusercontent.com/104349901/176145053-1e6e81a0-b03f-422d-a6c3-c6053082d396.png)
 <br><br><br>
 
-### 댓글 모달창
-![image](https://user-images.githubusercontent.com/44194990/171587394-e2959f83-e06c-462a-bf49-6b482fd02397.png)
+### 전시 리스트 페이지
+![image](https://user-images.githubusercontent.com/104349901/176145198-01f512bf-7339-4042-b0cc-8abd7a3f32b2.png)
 <br><br><br>
 
-### 좋아요 페이지
-![image](https://user-images.githubusercontent.com/44194990/171587441-8da8ef7b-d2ae-49ad-95e7-8d4245bc7699.png)
+### 유저의 전시 페이지
+![image](https://user-images.githubusercontent.com/104349901/176145352-1491913c-5756-4083-8423-0c90240c0e0d.png)
+<br><br><br>
+
+### 전시품 클릭시 상세 모달 페이지
+![image](https://user-images.githubusercontent.com/104349901/176145529-67f9c234-f608-4abc-a098-6b69fb024db8.png)
+<br><br><br>
+
+### 마이 페이지
+![image](https://user-images.githubusercontent.com/104349901/176145603-6eef381e-d80b-40f5-932c-cad720e15b62.png)
+<br><br><br>
+
+### 마이 페이지(하단)
+![image](https://user-images.githubusercontent.com/104349901/176145813-5dcd9ebc-591e-4db3-af11-974327ba95b6.png)
+<br><br><br>
+
+### 마이 전시 페이지(유저 전시의 개인버전)
+![image](https://user-images.githubusercontent.com/104349901/176146024-b76fa972-0e83-4073-b20d-3b0fa3160c2f.png)
+<br><br><br>
