@@ -7,4 +7,4 @@
 
 ### 팀 KPT 회고  
 
-<a href="">KPT 회고</a>
+<a href="https://kyumin1020.tistory.com/60">KPT 회고</a>
